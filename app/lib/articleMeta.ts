@@ -310,4 +310,25 @@ export const articleMeta: Record<string, ArticleMeta> = {
         category: 'Guides',
         readTime: '7 min read',
     },
+
+    'color-by-number-calm-coloring-guide': {
+        slug: 'color-by-number-calm-coloring-guide',
+        title: 'Color By Number Guide: How to Make Every Picture Feel Calmer and Cleaner',
+        description: 'A practical Color By Number guide for choosing colors, scanning numbered spaces, finishing pictures cleanly, and enjoying calmer browser coloring sessions.',
+        datePublished: '2026-05-26',
+        dateModified: '2026-05-26',
+        keywords: ['Color By Number guide', 'Color By Number tips', 'pixel coloring game', 'number coloring strategy'],
+        category: 'Guide',
+        readTime: '8 min read',
+    },
+    'why-color-by-number-is-a-good-relaxing-break': {
+        slug: 'why-color-by-number-is-a-good-relaxing-break',
+        title: 'Why Color By Number Works So Well as a Relaxing Browser Break',
+        description: 'A helpful look at why Color By Number can feel calming, how numbered coloring supports focus, and how to keep sessions healthy and enjoyable.',
+        datePublished: '2026-05-26',
+        dateModified: '2026-05-26',
+        keywords: ['Color By Number relaxing game', 'coloring game benefits', 'calm browser games', 'pixel art focus'],
+        category: 'Wellbeing',
+        readTime: '8 min read',
+    },
 };
